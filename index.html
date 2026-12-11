@@ -16,11 +16,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
+/* Arabic text: Lateef (SIL, OFL). Readex weights mapped one step up to match visual weight */
+@font-face{font-family:'SV Lateef';src:url(fonts/lateef-arabic-500-normal.woff2) format('woff2');font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;size-adjust:150%;ascent-override:68%;descent-override:34%}
+@font-face{font-family:'SV Lateef';src:url(fonts/lateef-arabic-600-normal.woff2) format('woff2');font-weight:500;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;size-adjust:150%;ascent-override:68%;descent-override:34%}
+@font-face{font-family:'SV Lateef';src:url(fonts/lateef-arabic-700-normal.woff2) format('woff2');font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;size-adjust:150%;ascent-override:68%;descent-override:34%}
+@font-face{font-family:'SV Lateef';src:url(fonts/lateef-arabic-800-normal.woff2) format('woff2');font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F;size-adjust:150%;ascent-override:68%;descent-override:34%}
+
 /* Plan: one rounded hero card; videos fill it, text sits in the calmest zone of each video (floor / blue screen / ceiling glass) */
 :root{
   --page:#f4f0ec; --brand:#7b3ff2; --brand-deep:#5b21d6; --ink:#1d1822; --ink2:#4a4350; --lav:#eadcff;
-  --display:'thmanyah serif text','Thmanyah','ثمانية','Readex Pro',system-ui,sans-serif;
-  --body:'Readex Pro','thmanyah serif text',system-ui,sans-serif;
+  --display:'SV Lateef','Readex Pro',system-ui,sans-serif;
+  --body:'SV Lateef','Readex Pro',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:var(--page);font-family:var(--body);-webkit-font-smoothing:antialiased}
